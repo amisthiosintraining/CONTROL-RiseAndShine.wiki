@@ -4,23 +4,5 @@ Oh lawd, I figured out the shiny textures in Control and I'm going all out and o
 
 Unfortunately, it's still limited to textures, so please don't ask me about making nudes or any type of modification that requires mesh/body altering.
 
-***
-
-| Outfit                | Status   | Release | File     |
-|-----------------------|:--------:|:-------:|:--------:|
-| Astral Dive           | Complete | Yes     | [Download](https://github.com/amisthiosintraining/CONTROL-RiseAndShine/releases/tag/astraldive_100) |
-| Asynchronous Suit     | Ongoing  | -       | -        |
-| Candidate P7          | Complete | Yes     | [Download](https://github.com/amisthiosintraining/CONTROL-RiseAndShine/releases/tag/candidatep7_100) |
-| Civilian              | -        | -       | -        |
-| Director's Suit       | -        | -       | -        |
-| Expedition Gear       | -        | -       | -        |
-| Golden Suit           | -        | -       | -        |
-| Janitor's Assistant   | -        | -       | -        |
-| Office Assistant      | -        | -       | -        |
-| Tactical Response     | -        | -       | -        |
-| Urban Response        | -        | -       | -        |
-| Cat Ears              | -        | -       | -        |
-| Extradimensional Suit | -        | -       | -        |
-
 
 
